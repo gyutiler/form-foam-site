@@ -8,7 +8,7 @@
 <meta property="og:title" content="이어록 | 휴대폰에서 쓰고, PC에서 이어서.">
 <meta property="og:image" content="https://gyutiler.github.io/form-foam-site/assets/windows.png">
 <link rel="icon" href="assets/mark.svg?v=116">
-<link rel="stylesheet" href="assets/site.css?v=117">
+<link rel="stylesheet" href="assets/site.css?v=118">
 <script defer src='assets/guide.js'></script>
 </head>
 <body>
@@ -32,10 +32,15 @@
 <p>Windows x64 · 1.0.17 · 343 MiB<br>설치 후 Google 계정을 선택하고 연결에 동의하세요.</p>
 <div class="actions"><a class="btn" id="exe" href="https://github.com/gyutiler/form-foam-site/releases/download/windows-v1.0.17/Ieorok-Setup-1.0.17-win-x64.exe">↓ Windows 설치 파일 다운로드</a></div>
 <details><summary>서명 없는 시험판 · 파일 확인 방법</summary>실행 전 PowerShell에서 Get-FileHash로 설치 파일의 SHA-256을 구해 아래 값과 비교하세요. 다르면 실행하지 마세요.<code>1DBEE9FC9F2E5025E0EBD2DACEB1797F1AB436B67F7EF837335456E60263D85E</code><a href="https://github.com/gyutiler/form-foam-site/releases/tag/windows-v1.0.17">GitHub 배포 내역 ↗</a></details></article>
-<article class="android"><h3><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#17b6f1" d="M3 1L18 16 3 31Z"/><path fill="#1bb369" d="M3 1L23 11 18 16Z"/><path fill="#f9b906" d="M23 11L31 16 23 21 18 16Z"/><path fill="#ed424c" d="M3 31L18 16 23 21Z"/></svg>Android <small>비공개 테스트</small></h3>
-<p>테스터로 등록한 Google 계정으로 참여한 뒤<br>같은 계정으로 Google Play에서 설치하세요.</p>
-<div class="actions"><a class="btn" id="join" href="https://play.google.com/apps/testing/com.gyutiler.memomind02">① 테스트 참여</a><a class="btn black" id="play" href="https://play.google.com/store/apps/details?id=com.gyutiler.memomind02">② Google Play 설치</a></div>
-<details><summary>참여 화면이 열리지 않나요?</summary>카카오톡에서 링크를 열었다면 Chrome에서 다시 열어 보세요. 브라우저와 Play 스토어 계정이 같은지 확인하세요. 아직 등록 전이라면 <a href="mailto:mattworker0@gmail.com">테스터 등록을 문의하세요.</a></details></article>
+<article class="android" id="android"><h3><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#17b6f1" d="M3 1L18 16 3 31Z"/><path fill="#1bb369" d="M3 1L23 11 18 16Z"/><path fill="#f9b906" d="M23 11L31 16 23 21 18 16Z"/><path fill="#ed424c" d="M3 31L18 16 23 21Z"/></svg>Android <small>비공개 테스트</small></h3>
+<p>휴대폰의 Play 스토어에서 사용하는 <b>같은 Google 계정</b>으로 세 단계를 진행하세요. 각 링크는 새 탭에서 열립니다.</p>
+<div class="test-steps"><div><a class="btn" id="group" href="https://groups.google.com/g/ieorok-android-testers" target="_blank" rel="noopener noreferrer">① 테스터 그룹 가입 <span aria-hidden="true">↗</span></a><span>Google 그룹스에서 <b>그룹 가입</b>을 누른 뒤 이 페이지로 돌아오세요.</span></div>
+<div><a class="btn" id="join" href="https://play.google.com/apps/testing/com.gyutiler.memomind02" target="_blank" rel="noopener noreferrer">② 테스트 참여 <span aria-hidden="true">↗</span></a><span>Google Play에서 참여를 확정하세요. 그룹 가입만으로는 참여가 완료되지 않습니다.</span></div>
+<div><a class="btn black" id="play" href="https://play.google.com/store/apps/details?id=com.gyutiler.memomind02" target="_blank" rel="noopener noreferrer">③ Google Play 설치 <span aria-hidden="true">↗</span></a><span>참여 완료 후 휴대폰에서 <b>설치</b> 또는 <b>업데이트</b>를 누르세요.</span></div>
+</div>
+<a class="test-guide" href="guide.html#android-test">처음이라면 단계별 설명 보기 →</a>
+<details><summary>기존 테스터도 그룹에 가입해야 하나요?</summary>이메일로 등록했던 분도 ①에서 그룹에 가입한 뒤 ②에서 상태를 확인하세요. 이미 테스트 참여 중이라면 탈퇴하지 말고 ③으로 넘어가세요.</details>
+<details><summary>참여 화면이 열리지 않나요?</summary>카카오톡에서 열었다면 Chrome에서 다시 열어 보세요. 그룹과 Play 스토어 계정을 확인하고, Google의 검토나 가입 정보 반영이 끝나지 않았다면 잠시 후 ②를 다시 열어 보세요. <a href="guide.html#join-help">문제 해결 방법 보기</a></details></article>
 </div></section>
 <section id="features" aria-label="주요 기능">
 <div><svg viewBox="0 0 56 56"><path d="M5 29L29 5H49V25L25 49Q22 52 19 49L5 35Q2 32 5 29Z"/><circle cx="38" cy="16" r="4" fill="#ffca00"/></svg>자동 제목과 분류</div>

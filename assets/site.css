@@ -121,3 +121,17 @@ nav .btn{padding:9px}
 .handbook aside{grid-template-columns:1fr}
 .read{display:block}
 }
+#android{scroll-margin-top:16px}
+.android p{min-height:0;margin-bottom:16px}
+.test-steps{display:grid;gap:14px}
+.test-steps>div{display:grid;grid-template-columns: minmax(175px,39%) 1fr;align-items:center;gap:14px}
+.test-steps .btn{font-size:16px;padding:12px 6px;gap:5px}
+.test-steps>div>span{font-size:15px;line-height:1.55;color:#41403a}
+.test-guide{display:inline-block;margin-top:19px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.handbook .test-index{grid-column:1/-1;border-bottom:1px solid #dbc982;margin-bottom:6px}
+.chapters #android-test h2:before{display:none;counter-increment:none}
+#android-test,#join-help{scroll-margin-top:20px}
+@media(max-width:1060px){
+.test-steps>div{grid-template-columns:1fr;gap:6px}
+.test-steps>div>span{font-size:14px}
+}
