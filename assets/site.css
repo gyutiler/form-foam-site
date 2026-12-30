@@ -129,9 +129,15 @@ nav .btn{padding:9px}
 .test-steps>div>span{font-size:15px;line-height:1.55;color:#41403a}
 .test-guide{display:inline-block;margin-top:19px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
 .handbook .test-index{grid-column:1/-1;border-bottom:1px solid #dbc982;margin-bottom:6px}
-.chapters #android-test h2:before{display:none;counter-increment:none}
+.chapters #android-test h2:before,.chapters #windows-install h2:before{display:none;counter-increment:none}
 #android-test,#join-help{scroll-margin-top:20px}
 @media(max-width:1060px){
 .test-steps>div{grid-template-columns:1fr;gap:6px}
 .test-steps>div>span{font-size:14px}
 }
+
+#windows,#verify-windows{scroll-margin-top:20px}
+#windows .win-note{font-size:15px;min-height:0;margin:8px 0 16px}
+#windows-install{overflow-wrap:anywhere}
+#windows-install code{background:#f4f1eb;border-radius:8px;padding:12px;font:14px/1.6 Consolas,monospace;user-select:all}
+#windows-install summary{line-height:1.55}
