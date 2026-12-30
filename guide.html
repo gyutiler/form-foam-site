@@ -48,19 +48,24 @@
 <details><summary>참여 대상이 아니라고 나오거나 설치가 안 돼요</summary><p>① 그룹 가입과 ② 참여 동의가 모두 끝났는지 확인하세요. 그룹스, 브라우저, Play 스토어의 이메일이 모두 같아야 합니다. Google 검토나 변경사항 반영에 시간이 걸릴 수 있으니 잠시 후 다시 시도하세요. 계속 안 되면 막힌 단계 번호와 오류 문구를 알려 주세요.</p></details>
 </section>
 <section id="windows-install"><h2>Windows 설치와 보안 경고</h2>
-<p><a href="./#windows">Windows 설치 파일 다운로드</a>에서 64비트용 이어록을 받으세요. 현재 1.0.17 시험판에는 게시자를 확인하는 디지털 서명이 없어 Windows가 경고를 표시할 수 있습니다.</p>
+<p><a href="./#windows">Windows ZIP 다운로드</a>에서 <b>Ieorok-Setup-1.0.17-win-x64.zip</b> 파일을 받으세요. 현재 1.0.17 시험판에는 게시자를 확인하는 디지털 서명이 없어 Windows가 경고를 표시할 수 있습니다.</p>
 <p class="tip"><b>경고 문구를 먼저 확인하세요.</b> ‘인식할 수 없는 앱’과 바이러스 탐지는 다릅니다. 위협이 탐지됐거나 파일 출처가 불분명하면 실행하지 마세요.</p>
-<h3 id="verify-windows">1. 받은 파일이 공식 배포본과 같은지 확인하세요</h3>
-<ol><li>파일 탐색기에서 <b>Ieorok-Setup-1.0.17-win-x64.exe</b>가 있는 폴더를 여세요. 창 위쪽 주소 표시줄을 클릭하고 <b>powershell</b>을 입력한 뒤 Enter를 누르세요.</li>
+<h3 id="verify-windows">1. ZIP을 풀고 설치 파일을 확인하세요</h3>
+<ol><li>파일 탐색기에서 다운로드한 ZIP을 오른쪽 클릭하고 <b>모두 압축 풀기</b>를 선택하세요. 저장 위치를 확인한 뒤 <b>압축 풀기</b>를 누르세요. ZIP 안에서 바로 실행하지 마세요.</li>
+<li>압축을 푼 폴더에서 <b>Ieorok-Setup-1.0.17-win-x64.exe</b>를 찾으세요. 창 위쪽 주소 표시줄을 클릭하고 <b>powershell</b>을 입력한 뒤 Enter를 누르세요.</li>
 <li>열린 PowerShell 창에서 아래 명령을 복사해 붙여 넣고 Enter를 누르세요. 이 명령은 파일을 실행하지 않고 SHA-256 값을 계산합니다.
 <code>(Get-FileHash -Algorithm SHA256 -LiteralPath '.\Ieorok-Setup-1.0.17-win-x64.exe').Hash</code></li>
-<li>출력된 64자리 값이 아래와 모두 같은지 확인하세요. 대소문자는 구분하지 않습니다. 파일을 찾지 못하면 폴더와 파일 이름을 확인하세요. 값이 다르거나 확인할 수 없으면 실행하지 마세요.
+<li>출력된 64자리 값이 아래 <b>EXE 확인값</b>과 같은지 확인하세요. 대소문자는 구분하지 않습니다. 파일을 찾지 못하면 폴더와 파일 이름을 확인하세요. 값이 다르거나 확인할 수 없으면 실행하지 마세요.
 <code>1DBEE9FC9F2E5025E0EBD2DACEB1797F1AB436B67F7EF837335456E60263D85E</code>
 <a href="https://github.com/gyutiler/form-foam-site/releases/tag/windows-v1.0.17">GitHub에서 1.0.17 배포 내역 확인 ↗</a></li></ol>
+<details><summary>압축을 풀기 전에 ZIP 파일도 확인하려면</summary><p>다운로드한 ZIP이 있는 폴더에서 위와 같은 방법으로 PowerShell을 열고 아래 명령을 실행하세요.</p>
+<code>(Get-FileHash -Algorithm SHA256 -LiteralPath '.\Ieorok-Setup-1.0.17-win-x64.zip').Hash</code>
+<b>ZIP 확인값</b><code>FF242DECDD44BC49DA4B31EB2A0E60310300118016A33B17DC0A198834085E3C</code>ZIP과 EXE는 서로 다른 파일입니다. 각 파일에 표시된 값과 비교하세요.</details>
 <p>값이 같으면 배포한 파일과 내용이 같다는 뜻입니다. 이 확인만으로 안전성이 보장되지는 않습니다.</p>
-<h3>2. 화면에 나온 문구에 따라 진행하세요</h3>
+<h3>2. 설치 파일을 실행하세요</h3>
+<p>파일을 확인했고 출처를 신뢰한다면 압축을 푼 폴더에서 EXE를 두 번 클릭하세요. 경고가 나타나면 아래에서 같은 문구를 찾아 확인하세요. ZIP으로 받아도 Windows 보안 경고가 나타날 수 있습니다.</p>
 <details open><summary>‘Windows의 PC 보호’ 또는 ‘인식할 수 없는 앱’</summary><p>Microsoft Defender SmartScreen 화면에서 위의 파일 확인을 마쳤고 배포처를 신뢰하는 경우에만 <b>추가 정보</b>를 누르세요. 앱 이름이 위 설치 파일과 같은지 확인하세요. 게시자가 ‘알 수 없는 게시자’로 표시될 수 있습니다. 계속 설치하려면 <b>실행</b>을 선택하세요. 영문 화면에서는 <b>More info → Run anyway</b>입니다. 실행 버튼이 없거나 판단이 어렵다면 창을 닫으세요.</p></details>
-<details><summary>‘스마트 앱 컨트롤이 앱을 차단했습니다’ 또는 실행 버튼이 없어요</summary><p>설치를 멈추세요. 스마트 앱 컨트롤은 특정 앱 하나만 예외로 허용할 수 없습니다. 보안 기능을 끄거나 ZIP으로 바꿔 실행하지 마세요. 회사나 학교의 관리 정책이 표시되면 담당 관리자에게 문의하세요. <a href="https://support.microsoft.com/ko-kr/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions">Microsoft의 스마트 앱 컨트롤 안내 ↗</a></p></details>
+<details><summary>‘스마트 앱 컨트롤이 앱을 차단했습니다’ 또는 실행 버튼이 없어요</summary><p>설치를 멈추세요. 스마트 앱 컨트롤은 특정 앱 하나만 예외로 허용할 수 없습니다. 보안 기능을 끄거나 차단된 파일을 다시 압축해 실행하지 마세요. 회사나 학교의 관리 정책이 표시되면 담당 관리자에게 문의하세요. <a href="https://support.microsoft.com/ko-kr/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions">Microsoft의 스마트 앱 컨트롤 안내 ↗</a></p></details>
 <details><summary>브라우저가 다운로드를 차단했거나 바이러스가 탐지됐어요</summary><p>다운로드를 강행하거나 격리된 파일을 복원하지 마세요. 보안 프로그램에서 제외 항목을 추가하지 말고, 표시된 경고 문구와 탐지 이름을 아래 문의처로 알려 주세요.</p></details>
 <details><summary>‘이 앱이 디바이스를 변경할 수 있도록 허용하시겠어요?’</summary><p>Windows의 사용자 계정 컨트롤 창입니다. 설치 과정에서 필요한 .NET 데스크톱 런타임이나 WebView2 설치가 시작될 수 있습니다. 방금 시작한 설치와 관련된 구성 요소인지, 표시된 앱과 게시자를 신뢰할 수 있는지 확인하세요. 예상하지 못한 요청이거나 확실하지 않으면 <b>아니요</b>를 선택하세요.</p></details>
 <h3>3. 설치를 마친 뒤 이어록을 여세요</h3>
